@@ -1,20 +1,20 @@
 {
-  "name": "methylmap",
-  "package": "methylmap",
-  "version": "1.0.0",
-  "title": "مكتبة methylmap للغة APL",
-  "description": "مكتبة methylmap للغة APL. كلمات عربية للغة APL تلف حزمة methylmap.",
-  "entry": "methylmap_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "methylmap"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "methylmap"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-methylmap"
+ "name": "methylmap",
+ "package": "methylmap",
+ "version": "1.0.0",
+ "title": "مكتبة methylmap للغة APL",
+ "description": "رسم تعديلات النيوكليوتيدات على نطاق السكان بأسماء عربية: تعليم الجينات والنسخ.",
+ "entry": "methylmap_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "methylmap"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "methylmap"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-methylmap"
 }
